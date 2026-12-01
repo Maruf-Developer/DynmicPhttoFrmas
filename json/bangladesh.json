@@ -534,12 +534,12 @@
       "order": 1
     },
     "03": {
-      "api_file": "json/categories/fitr.txt",
-      "name": "ঈদুল ফিতর",
-      "suffix": "fitr",
-      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/fitr.webp",
-      "order": 4
-    },
+        "api_file": "json/categories/bangladesh.txt",
+        "name": "১৬ ডিসেম্বর",
+        "suffix": "december16",
+        "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/dec16.webp",
+        "order": 2
+      },
     "04": {
       "api_file": "json/categories/mayday.txt",
       "name": "শ্রমিক দিবস",
@@ -548,6 +548,13 @@
       "order": 5
     },
     "05": {
+      "api_file": "json/categories/fitr.txt",
+      "name": "ঈদুল ফিতর",
+      "suffix": "fitr",
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/fitr.webp",
+      "order": 4
+    },
+    "06": {
       "api_file": "json/categories/adha.txt",
       "name": "ঈদুল আযহা",
       "suffix": "adha",
