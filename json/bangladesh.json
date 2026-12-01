@@ -531,40 +531,40 @@
       "name": "পহেলা বৈশাখ",
       "suffix": "boishakh",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/pohela.webp",
-      "order": 1
+      "order": 2
     },
     "03": {
-        "api_file": "json/categories/bangladesh.txt",
-        "name": "১৬ ডিসেম্বর",
-        "suffix": "december16",
-        "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/dec16.webp",
-        "order": 2
-      },
+      "api_file": "json/categories/bangladesh.txt",
+      "name": "১৬ ডিসেম্বর",
+      "suffix": "december16",
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/dec16.webp",
+      "order": 1
+    },
     "04": {
       "api_file": "json/categories/mayday.txt",
       "name": "শ্রমিক দিবস",
       "suffix": "mayday",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/mayday.webp",
-      "order": 5
+      "order": 3
     },
     "05": {
       "api_file": "json/categories/fitr.txt",
       "name": "ঈদুল ফিতর",
       "suffix": "fitr",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/fitr.webp",
-      "order": 4
+      "order": 6
     },
     "06": {
       "api_file": "json/categories/adha.txt",
       "name": "ঈদুল আযহা",
       "suffix": "adha",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/adha.webp",
-      "order": 6
+      "order": 7
     },
     "21": {
       "name": "বিএনপি",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/bnp.webp",
-      "order": 3,
+      "order": 5,
       "sub_categories": {
         "01": {
           "api_file": "json/categories/august19.txt",
@@ -609,18 +609,18 @@
           "order": 5
         },
         "08": {
-            "api_file": "json/categories/bnp.txt",
-            "name": "তারেক রহমান জন্মদিন",
-            "suffix": "november20",
-            "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
-            "order": 20
-          }
+          "api_file": "json/categories/bnp.txt",
+          "name": "তারেক রহমান জন্মদিন",
+          "suffix": "november20",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
+          "order": 20
+        }
       }
     },
     "22": {
       "name": "আওয়ামী লীগ",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/awami.webp",
-      "order": 2,
+      "order": 4,
       "sub_categories": {
         "01": {
           "api_file": "json/categories/awami.txt",
