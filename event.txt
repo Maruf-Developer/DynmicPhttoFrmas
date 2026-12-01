@@ -145,7 +145,7 @@
  ],
 
 
-"newyear_portrait_locked": ["1,5,13,19"],
+"newyear_portrait_locked": ["1,16"],
   "newyear_portrait": [
     "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p%20(1).webp",
     "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p%20(2).webp",
@@ -170,7 +170,7 @@
   ],
 
 
-"newyear_landscape_locked": ["1,10"],
+"newyear_landscape_locked": ["1,13"],
   "newyear_landscape": [
     "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/l%20(1).webp",
     "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/l%20(2).webp",
