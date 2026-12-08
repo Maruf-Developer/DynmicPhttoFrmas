@@ -1,5 +1,5 @@
 {
-  "december16_locked": [1,2],
+  "december16_locked": [1,2,6],
   "december16": [
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(1).webp",
