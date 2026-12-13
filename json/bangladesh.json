@@ -545,21 +545,21 @@
       "name": "শ্রমিক দিবস",
       "suffix": "mayday",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/mayday.webp",
-      "order": 8
+      "order": 4
     },
     "05": {
       "api_file": "json/categories/fitr.txt",
       "name": "ঈদুল ফিতর",
       "suffix": "fitr",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/fitr.webp",
-      "order": 6
+      "order": 8
     },
     "06": {
       "api_file": "json/categories/adha.txt",
       "name": "ঈদুল আযহা",
       "suffix": "adha",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/adha.webp",
-      "order": 7
+      "order": 9
     },
     "07": {
       "api_file": "json/categories/bangladesh.txt",
@@ -568,19 +568,17 @@
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/december14.webp",
       "order": 3
     },
-    
     "08": {
       "api_file": "json/categories/elections.txt",
       "name": "নির্বাচনী পোস্টার",
       "suffix": "elections",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/MmberCharmnElctoin/banner.webp",
-      "order": 28
+      "order": 5
     },
-    
     "21": {
       "name": "বিএনপি",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/bnp.webp",
-      "order": 5,
+      "order": 7,
       "sub_categories": {
         "01": {
           "api_file": "json/categories/august19.txt",
@@ -631,7 +629,6 @@
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
           "order": 20
         },
-        
         "09": {
           "api_file": "json/categories/bnp.txt",
           "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
@@ -644,7 +641,7 @@
     "22": {
       "name": "আওয়ামী লীগ",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/awami.webp",
-      "order": 4,
+      "order": 6,
       "sub_categories": {
         "01": {
           "api_file": "json/categories/awami.txt",
