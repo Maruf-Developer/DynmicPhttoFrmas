@@ -561,6 +561,13 @@
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/adha.webp",
       "order": 7
     },
+    "07": {
+        "api_file": "json/categories/bangladesh.txt",
+        "name": "বুদ্ধিজীবী দিবস",
+        "suffix": "buddhijibi",
+        "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/december14.webp",
+        "order": 28
+      },
     "21": {
       "name": "বিএনপি",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/bnp.webp",
