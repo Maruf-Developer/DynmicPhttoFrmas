@@ -1,5 +1,5 @@
 {
- "elections_locked": [],
+ "elections_locked": [1,2,3,4,5,8],
   "elections": [
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/MmberCharmnElctoin/p%20(1)_thumb.webp",
