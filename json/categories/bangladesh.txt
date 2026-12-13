@@ -49,5 +49,25 @@
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(12).webp",
       "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(12).webp"
     }
+],
+
+  "december14_locked": [],
+  "december14": [
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(1)_thumb.webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(1).webp"
+    },
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(2).webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(2).webp"
+    },
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(3)_thumb.webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(3).webp"
+    },
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(4)_thumb.webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/14decmbrPhtoFrmes/p%20(4).webp"
+    }
 ]
 }
