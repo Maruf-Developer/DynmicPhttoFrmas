@@ -568,6 +568,15 @@
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/december14.webp",
       "order": 3
     },
+    
+    "08": {
+      "api_file": "json/categories/elections.txt",
+      "name": "নির্বাচনী পোস্টার",
+      "suffix": "elections",
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/MmberCharmnElctoin/banner.webp",
+      "order": 28
+    },
+    
     "21": {
       "name": "বিএনপি",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/bnp.webp",
@@ -621,6 +630,14 @@
           "suffix": "november20",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
           "order": 20
+        },
+        
+        "09": {
+          "api_file": "json/categories/bnp.txt",
+          "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
+          "suffix": "khaledadeath",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
+          "order": 21
         }
       }
     },
