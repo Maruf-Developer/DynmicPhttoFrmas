@@ -1,5 +1,5 @@
 {
-  "december16_locked": [1,2,6],
+  "december16_locked": [2,4,5,7],
   "december16": [
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(1).webp",
@@ -8,14 +8,6 @@
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(2).webp",
       "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(2).webp"
-    },
-    {
-      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(3).webp",
-      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(3).webp"
-    },
-    {
-      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(4).webp",
-      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(4).webp"
     },
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(7).webp",
@@ -80,6 +72,14 @@
     {
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(12).webp",
       "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(12).webp"
+    },
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(3).webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(3).webp"
+    },
+    {
+      "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(4).webp",
+      "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/16decmbrPhtoFrmes/p%20(4).webp"
     }
 ],
 
