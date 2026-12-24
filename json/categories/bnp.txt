@@ -367,7 +367,22 @@
     "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/p%20(4)_thumb.webp",
     "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/p%20(4).webp"
   }
-]
+],
 
+"dec25_locked": [1],
+  "dec25": [
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(1)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(1).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(2)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(2).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(3)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/p%20(3).webp"
+  }
+]
 
 }
