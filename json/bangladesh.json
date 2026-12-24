@@ -635,6 +635,14 @@
           "suffix": "khaledadeath",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
           "order": 21
+        },
+        
+        "10": {
+          "api_file": "json/categories/bnp.txt",
+          "name": "স্বদেশ প্রত্যাবর্তন",
+          "suffix": "dec25",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/banner.webp",
+          "order": 22
         }
       }
     },
