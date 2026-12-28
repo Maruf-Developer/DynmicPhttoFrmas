@@ -620,29 +620,28 @@
           "name": "বিপ্লব ও সংহতি দিবস",
           "suffix": "november7",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/november7/banner.webp",
-          "order": 5
+          "order": 7
         },
         "08": {
           "api_file": "json/categories/bnp.txt",
           "name": "তারেক রহমান জন্মদিন",
           "suffix": "november20",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
-          "order": 20
+          "order": 8
         },
         "09": {
           "api_file": "json/categories/bnp.txt",
           "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
           "suffix": "khaledadeath",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
-          "order": 21
+          "order": 5
         },
-        
         "10": {
           "api_file": "json/categories/bnp.txt",
           "name": "স্বদেশ প্রত্যাবর্তন",
           "suffix": "dec25",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/dec25/banner.webp",
-          "order": 22
+          "order": 6
         }
       }
     },
