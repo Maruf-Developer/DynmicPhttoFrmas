@@ -164,7 +164,7 @@
             "name": "তারেক রহমান কারামুক্তি",
             "suffix": "september3",
             "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/karamukti/september3/banner_19.webp",
-            "order": 5
+            "order": 21
           },
           "06": {
             "api_file": "bnp.txt",
@@ -186,7 +186,15 @@
             "suffix": "november20",
             "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_banner.webp",
             "order": 20
-          }
+          },
+          
+        "09": {
+          "api_file": "bnp.txt",
+          "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
+          "suffix": "khaledadeath",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
+          "order": 5
+        }
         }
       },
       "22": {
