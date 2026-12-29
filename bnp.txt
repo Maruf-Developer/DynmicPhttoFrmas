@@ -167,7 +167,17 @@
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(21).webp",
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(18).webp",
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(19).webp"
-]
+  ],
+
+  "khaledadeath_locked": [],
+  "khaledadeath": [
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(1).webp",
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(2).webp",
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(3).webp",
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(4).webp",
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(5).webp",
+  "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(6).webp"
+  ]
 
 
 }
