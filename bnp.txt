@@ -169,7 +169,7 @@
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(19).webp"
   ],
 
-  "khaledadeath_locked": [],
+  "khaledadeath_locked": ["1,2,6"],
   "khaledadeath": [
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(1).webp",
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/f%20(2).webp",
