@@ -156,7 +156,7 @@
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/foundation/january1/48_f%20(8).webp"
   ],
 
-  "november20_square_locked": ["1,4,6,8,9,13,14,15,17,20"],
+  "november20_square_locked": ["1,6,9,13,20"],
   "november20_square": [
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(1).webp",
   "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/birthday/tarek/62_f%20(2).webp",
