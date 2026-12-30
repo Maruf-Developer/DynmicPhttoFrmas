@@ -193,6 +193,13 @@
           "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
           "suffix": "khaledadeath",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
+          "order": 21
+        },
+        "10": {
+          "api_file": "bnp.txt",
+          "name": "ছাত্রদল প্রতিষ্ঠাবার্ষিকী",
+          "suffix": "january1",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/foundation/january1/48_p%20(1)_thumb.webp",
           "order": 5
         }
         }
@@ -618,17 +625,24 @@
         },
         "05": {
           "api_file": "json/categories/bnp.txt",
+          "name": "ছাত্রদল প্রতিষ্ঠাবার্ষিকী",
+          "suffix": "january1",
+          "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/foundation/january1/48_p%20(1)_thumb.webp",
+          "order": 4
+        },
+        "06": {
+          "api_file": "json/categories/bnp.txt",
           "name": "যুবদল প্রতিষ্ঠাবার্ষিকী",
           "suffix": "october27",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/foundation/oct27/banner48.webp",
-          "order": 4
+          "order": 5
         },
         "07": {
           "api_file": "json/categories/bnp.txt",
           "name": "বিপ্লব ও সংহতি দিবস",
           "suffix": "november7",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/BNPPhtttoFrmaes/november7/banner.webp",
-          "order": 7
+          "order": 9
         },
         "08": {
           "api_file": "json/categories/bnp.txt",
@@ -642,7 +656,7 @@
           "name": "খালেদা জিয়া মৃত্যুবার্ষিকী",
           "suffix": "khaledadeath",
           "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/DeathAnnivrsry/khaleda/banner.webp",
-          "order": 5
+          "order": 7
         },
         "10": {
           "api_file": "json/categories/bnp.txt",
