@@ -1,5 +1,5 @@
 {
-  "newyear_locked": [1,6,9,10],
+  "newyear_locked": [1,6,9,10,12,13],
   "newyear":
     [
   {
@@ -41,6 +41,22 @@
   {
     "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(15)_thumb.webp",
     "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(15).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(18)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(18).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(19)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(19).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(20)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(20).webp"
+  },
+  {
+    "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(21)_thumb.webp",
+    "bg_url": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(21).webp"
   },
   {
     "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(1)_thumb.webp",
