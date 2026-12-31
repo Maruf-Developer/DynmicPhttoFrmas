@@ -581,7 +581,7 @@
       "name": "বুদ্ধিজীবী দিবস",
       "suffix": "december14",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_poster/december14.webp",
-      "order": 3
+      "order": 30
     },
     "08": {
       "api_file": "json/categories/elections.txt",
@@ -590,6 +590,15 @@
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/BangllaPhtoFrmes/refs/heads/main/MmberCharmnElctoin/banner.webp",
       "order": 5
     },
+    
+    "09": {
+        "api_file": "json/categories/event.txt",
+        "name": "New Year",
+        "suffix": "newyearb",
+        "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(12)_thumb.webp",
+        "order": 3
+      },
+    
     "21": {
       "name": "বিএনপি",
       "thumb": "https://raw.githubusercontent.com/Maruf-Developer/DynmicPhttoFrmas/refs/heads/main/thumb_sm/bnp.webp",
