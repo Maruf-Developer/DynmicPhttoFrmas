@@ -89,8 +89,8 @@
 ],
 
 
-  "newyearb_locked": [1,4,7,8],
-  "newyearb":
+  "banglanw_locked": [1,4,7,8],
+  "banglanw":
     [
   {
     "thumb": "https://raw.githubusercontent.com/Maruf-Developer/GlobalFestivlFrams/refs/heads/main/NewwYeaarPhotFrems/2027/p2027%20(8)_thumb.webp",
